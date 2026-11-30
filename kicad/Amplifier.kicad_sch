@@ -571,121 +571,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:-12V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "-12V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"-12V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "-12V_0_0"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "-12V_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy 0.762 1.27) (xy 0 2.54) (xy -0.762 1.27) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -802,12 +687,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 139.7 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99e8ade4-40de-44f9-a94d-654c9527ac01")
-	)
 	(wire
 		(pts
 			(xy 139.7 48.26) (xy 139.7 52.07)
@@ -850,6 +729,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 57.15) (xy 157.48 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d90b0b3-21c3-43c9-9d22-ab9f95d65eea")
+	)
+	(wire
+		(pts
 			(xy 90.17 58.42) (xy 92.71 58.42)
 		)
 		(stroke
@@ -860,17 +749,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 78.74) (xy 139.7 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8babdbf6-d3b3-4a6d-8107-49bb1c7db6da")
-	)
-	(wire
-		(pts
-			(xy 139.7 69.85) (xy 139.7 78.74)
+			(xy 139.7 69.85) (xy 139.7 81.28)
 		)
 		(stroke
 			(width 0)
@@ -901,6 +780,54 @@
 		(uuid "21b5f52d-e3e3-4287-a961-ec6b78991033")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 71.4005 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Vneg"
+		(shape input)
+		(at 139.7 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "50442c34-c64d-4d6e-bf67-3989f9681dd5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 147.1604 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "DC_IN"
+		(shape input)
+		(at 154.94 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "876c2cc0-2ef7-4204-a993-95947261b996")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.5119 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1021,7 +948,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
 		(at 100.33 82.55 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1029,7 +956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "149b0066-6019-423c-9a97-77b71e2f8510")
-		(property "Reference" "OP_AMP3"
+		(property "Reference" "OP_AMP1"
 			(at 100.33 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1109,8 +1036,8 @@
 		(instances
 			(project "425_design"
 				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7/751d7879-9fba-4e48-9af8-97eaf0949405"
-					(reference "OP_AMP3")
-					(unit 1)
+					(reference "OP_AMP1")
+					(unit 2)
 				)
 			)
 		)
@@ -1383,7 +1310,7 @@
 		(dnp no)
 		(uuid "7e7d73bd-95ff-41ce-898b-658558e968e3")
 		(property "Reference" "OP_AMP1"
-			(at 100.33 50.8 0)
+			(at 100.33 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1469,8 +1396,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:-12V")
-		(at 139.7 78.74 0)
+		(lib_id "Amplifier_Operational:TL072")
+		(at 165.1 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1478,11 +1405,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "af920082-ed7a-4e59-b05f-d174a799558a")
-		(property "Reference" "#PWR04"
-			(at 139.7 82.55 0)
-			(hide yes)
+		(uuid "96869614-89cd-40b7-8474-5ff553ff2647")
+		(property "Reference" "OP_AMP4"
+			(at 165.1 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1491,8 +1416,8 @@
 				)
 			)
 		)
-		(property "Value" "-12V"
-			(at 139.7 73.66 0)
+		(property "Value" "TL072"
+			(at 165.1 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1502,7 +1427,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 78.74 0)
+			(at 165.1 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1512,8 +1437,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 139.7 78.74 0)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 165.1 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1523,8 +1448,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"-12V\""
-			(at 139.7 78.74 0)
+		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 165.1 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1533,14 +1458,35 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "6"
+			(uuid "59f82af7-c0c0-4916-845f-0e791af97875")
 		)
 		(pin "1"
-			(uuid "47dd89f8-221c-4766-8b93-738277c4403a")
+			(uuid "fb6b8e32-b9cd-4e80-93c5-c6ddba044772")
+		)
+		(pin "5"
+			(uuid "aa5c551f-fea0-4ada-a98f-401d69c0616e")
+		)
+		(pin "8"
+			(uuid "7542df5e-86cf-458a-aa2d-a0707eff732d")
+		)
+		(pin "4"
+			(uuid "6cae319b-7f89-4b19-9f97-8a159c8a9654")
+		)
+		(pin "2"
+			(uuid "ed2a4281-5f02-4199-8950-34300ac8c2e0")
+		)
+		(pin "7"
+			(uuid "3b0cb5ea-7814-4cb8-8de3-51f568a8d7f6")
+		)
+		(pin "3"
+			(uuid "8f21cfba-3a5e-4272-87dd-8feeae2c32c8")
 		)
 		(instances
 			(project "425_design"
 				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7/751d7879-9fba-4e48-9af8-97eaf0949405"
-					(reference "#PWR04")
+					(reference "OP_AMP4")
 					(unit 1)
 				)
 			)

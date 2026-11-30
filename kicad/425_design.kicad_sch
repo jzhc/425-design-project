@@ -674,278 +674,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Amplifier_Operational:TL072"
-			(pin_names
-				(offset 0.127)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TL072"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "dual opamp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TL072_1_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TL072_2_1"
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TL072_3_1"
-				(pin power_in line
-					(at -2.54 -7.62 90)
-					(length 3.81)
-					(name "V-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
@@ -1895,16 +1623,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 121.92) (xy 30.48 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "753e8a3c-30d7-4f6a-bfb7-28b8c0f3d61b")
-	)
-	(wire
-		(pts
 			(xy 68.58 43.18) (xy 71.12 43.18)
 		)
 		(stroke
@@ -2239,30 +1957,6 @@
 			)
 		)
 	)
-	(global_label "DC_IN"
-		(shape input)
-		(at 27.94 121.92 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d61c9485-fbc1-4bc5-8763-1b15bb87e783")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.5119 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "+12V"
 		(shape input)
 		(at 39.37 24.13 0)
@@ -2440,103 +2134,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:TL072")
-		(at 38.1 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1a8cda33-83b9-4f94-ac1e-97eac8232a30")
-		(property "Reference" "OP_AMP"
-			(at 38.1 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TL072"
-			(at 38.1 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 38.1 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 38.1 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "59f82af7-c0c0-4916-845f-0e791af97875")
-		)
-		(pin "1"
-			(uuid "31b8497f-cf7e-4f0a-9b7e-972d18b46c26")
-		)
-		(pin "5"
-			(uuid "aa5c551f-fea0-4ada-a98f-401d69c0616e")
-		)
-		(pin "8"
-			(uuid "7542df5e-86cf-458a-aa2d-a0707eff732d")
-		)
-		(pin "4"
-			(uuid "6cae319b-7f89-4b19-9f97-8a159c8a9654")
-		)
-		(pin "2"
-			(uuid "ddd313e7-d13c-4948-999b-435755c3426a")
-		)
-		(pin "7"
-			(uuid "3b0cb5ea-7814-4cb8-8de3-51f568a8d7f6")
-		)
-		(pin "3"
-			(uuid "9726e2d0-0104-4bf6-ad0b-479b4dec9553")
-		)
-		(instances
-			(project "425_design"
-				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7"
-					(reference "OP_AMP")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "425:PJ-102A")
 		(at 31.75 24.13 0)
 		(unit 1)
@@ -2548,7 +2145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "370d52da-600f-4f6a-8359-14d702b000cb")
-		(property "Reference" "DC_JACK"
+		(property "Reference" "DC_JACK1"
 			(at 29.7829 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2664,104 +2261,7 @@
 		(instances
 			(project "425_design"
 				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7"
-					(reference "DC_JACK")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:TL072")
-		(at 38.1 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4b65f5ba-9365-485b-9225-41ca8b0a2422")
-		(property "Reference" "OP_AMP2"
-			(at 38.1 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TL072"
-			(at 38.1 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 38.1 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 38.1 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "59f82af7-c0c0-4916-845f-0e791af97876")
-		)
-		(pin "1"
-			(uuid "e991d1c0-df01-482a-a37f-69bae1ca4939")
-		)
-		(pin "5"
-			(uuid "aa5c551f-fea0-4ada-a98f-401d69c0616f")
-		)
-		(pin "8"
-			(uuid "7542df5e-86cf-458a-aa2d-a0707eff732e")
-		)
-		(pin "4"
-			(uuid "6cae319b-7f89-4b19-9f97-8a159c8a9655")
-		)
-		(pin "2"
-			(uuid "cf8da26e-4554-4a12-a5d0-ef19893c96a2")
-		)
-		(pin "7"
-			(uuid "3b0cb5ea-7814-4cb8-8de3-51f568a8d7f7")
-		)
-		(pin "3"
-			(uuid "06e5ac64-e6ae-44b7-814e-78450f386e32")
-		)
-		(instances
-			(project "425_design"
-				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7"
-					(reference "OP_AMP2")
+					(reference "DC_JACK1")
 					(unit 1)
 				)
 			)
@@ -2779,7 +2279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7442b1b8-8fa2-4d14-8d5b-20a7fceb225f")
-		(property "Reference" "5V_REGULATOR"
+		(property "Reference" "5V_REGULATOR1"
 			(at 38.1 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2846,7 +2346,7 @@
 		(instances
 			(project "425_design"
 				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7"
-					(reference "5V_REGULATOR")
+					(reference "5V_REGULATOR1")
 					(unit 1)
 				)
 			)
@@ -3109,7 +2609,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "def65dd3-68ed-4832-b1cc-5f8447eaa241")
-		(property "Reference" "negative_charge_pump"
+		(property "Reference" "negative_charge_pump1"
 			(at 157.48 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3191,7 +2691,7 @@
 		(instances
 			(project "425_design"
 				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7"
-					(reference "negative_charge_pump")
+					(reference "negative_charge_pump1")
 					(unit 1)
 				)
 			)
@@ -3209,7 +2709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8504ded-e18b-496b-bb9a-aee00468497d")
-		(property "Reference" "DISPLAY"
+		(property "Reference" "DISPLAY1"
 			(at 78.74 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3279,7 +2779,7 @@
 		(instances
 			(project "425_design"
 				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7"
-					(reference "DISPLAY")
+					(reference "DISPLAY1")
 					(unit 1)
 				)
 			)
