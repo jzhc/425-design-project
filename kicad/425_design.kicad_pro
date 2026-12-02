@@ -619,12 +619,66 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -677,7 +731,7 @@
         "uuid": "784ca311-01f8-4f25-9dad-727eaff47bc7"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-15,5V_REGULATOR1,C1-11,DC_JACK1,DISPLAY1,J1,OP_AMP1,OP_AMP3-4,R1,SW1,U1-4,negative_charge_pump1",
+    "used_designators": "#FLG1-3,#PWR1-41,5V_REGULATOR1,C1-13,D1,DC_JACK1,DISPLAY1,J1-2,OP_AMP1,OP_AMP3-4,R1-5,R9,R2a1,R2b1,RV2,SW1-2,U1-6,negative_charge_pump1",
     "variants": []
   },
   "sheets": [
