@@ -2628,12 +2628,6 @@
 		(uuid "81e43a7c-9b17-44db-ab3b-4220cb811a12")
 	)
 	(junction
-		(at 43.18 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86761e9f-b0db-4c25-b79e-eb0200509f7f")
-	)
-	(junction
 		(at 184.15 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2785,16 +2779,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 78.74) (xy 43.18 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d2e54dc-75ec-4403-adac-0c920e49e1a9")
-	)
-	(wire
-		(pts
 			(xy 201.93 81.28) (xy 204.47 81.28)
 		)
 		(stroke
@@ -2872,16 +2856,6 @@
 			(type default)
 		)
 		(uuid "3854f540-9dfe-436e-ae08-84e4be553b0d")
-	)
-	(wire
-		(pts
-			(xy 43.18 74.93) (xy 43.18 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39a50d7a-6f35-41d6-b8c0-845a4043d3b4")
 	)
 	(wire
 		(pts
@@ -3095,7 +3069,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 78.74) (xy 46.99 78.74)
+			(xy 41.91 78.74) (xy 46.99 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6582,84 +6556,6 @@
 				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7/751d7879-9fba-4e48-9af8-97eaf0949405"
 					(reference "U2")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 43.18 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bc0764b4-9991-4250-b611-c5282831ef73")
-		(property "Reference" "TP6"
-			(at 32.766 66.802 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPGND_OPAMP"
-			(at 32.766 69.342 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D2.0mm"
-			(at 48.26 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 43.18 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6753f77a-fd85-4af8-be3a-be335a14a3ef")
-		)
-		(instances
-			(project "425_design"
-				(path "/784ca311-01f8-4f25-9dad-727eaff47bc7/751d7879-9fba-4e48-9af8-97eaf0949405"
-					(reference "TP6")
-					(unit 1)
 				)
 			)
 		)
