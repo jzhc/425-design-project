@@ -5576,7 +5576,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "POT_P120PK-x25_TTE"
+		(property "Footprint" "425:POT_P120PK-x25_TTE"
 			(at 116.84 85.09 0)
 			(hide yes)
 			(show_name no)

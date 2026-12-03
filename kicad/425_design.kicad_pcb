@@ -2965,7 +2965,7 @@
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C9"
-			(at 2.5 -2.5 90)
+			(at 4.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "12d02d52-287e-4553-9a4d-70496d05c3d5")
 			(effects
@@ -2976,7 +2976,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 1.5 2 90)
+			(at 1 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "c10ff96f-b7cd-4619-b4bc-04b008a204b5")
 			(effects
@@ -4747,7 +4747,7 @@
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8a8f2ee6-3a07-467d-8736-b2cb98fe154e")
+			(uuid "5adb2c97-1c08-4e84-abbd-3ff6ec43f50e")
 			(effects
 				(font
 					(size 1 1)
@@ -4758,7 +4758,7 @@
 		(property "Value" "MountingHole_3.2mm_M3"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(uuid "bb920d48-7155-49a4-943a-f08e5368d3fb")
+			(uuid "7bd12d7a-5e2b-4f71-bf13-f0ec0c28cd59")
 			(effects
 				(font
 					(size 1 1)
@@ -4770,7 +4770,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49064a91-62bd-411f-b9f6-8fe515c372a2")
+			(uuid "5710f821-5387-41f2-9d2c-8be5f09d13d4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4781,7 +4781,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "848ada5f-1909-4892-828b-67136bda6498")
+			(uuid "2863b262-1dc8-4985-b617-c7b1fad2eb60")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14234,7 +14234,7 @@
 		(property "Reference" "U2"
 			(at 7.31 -2.33 0)
 			(layer "F.SilkS")
-			(uuid "7e4b8008-9b91-4f47-9d44-91572703dc51")
+			(uuid "512332f7-419a-4af5-9328-9bc2ae8fa050")
 			(effects
 				(font
 					(size 1 1)
@@ -14245,7 +14245,7 @@
 		(property "Value" "TL072"
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
-			(uuid "941b2870-1814-4c7b-9fb0-f4fec268fa06")
+			(uuid "1f80a231-e849-489f-88bb-3ffb1ff97e2d")
 			(effects
 				(font
 					(size 1 1)
@@ -14257,7 +14257,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1e0f7c6e-0ccf-45c8-882f-b4122d013da5")
+			(uuid "7c73a42c-d2ae-4e0e-ae00-2fa5d6102890")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14268,7 +14268,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ccda932f-f64d-4e68-b3d3-4ce66401eaaf")
+			(uuid "2b52c0ae-122f-4569-8166-6ca491b5101e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17752,10 +17752,22 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "B EE 425 AUTUMN 2026-12\nFUNCTION GENERATOR\nJACKY AND MILLARD\n"
-		(at 41 117.5 0)
+	(gr_text "MT\n"
+		(at 42.5 123.5 0)
 		(layer "F.SilkS")
-		(uuid "fc99b422-040b-458d-b57d-c74335cfceb8")
+		(uuid "ab6a996d-1915-4aaf-ae13-531f61af3f79")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 44 51.5 0)
+		(layer "F.SilkS")
+		(uuid "9ff191f7-f080-4bbb-bcb6-c69630de2dcc")
 		(effects
 			(font
 				(size 1 1)
@@ -17768,6 +17780,18 @@
 		(at 60 127 0)
 		(layer "F.SilkS")
 		(uuid "8e6aeba6-a2cf-4d89-bbd6-734aebb62ee0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MT M3"
+		(at 67 47.5 0)
+		(layer "F.SilkS")
+		(uuid "a5394bde-c4d5-4ed9-84dd-e4cdd2b9761c")
 		(effects
 			(font
 				(size 1 1)
@@ -17876,6 +17900,54 @@
 		(at 113.5 111 0)
 		(layer "F.SilkS")
 		(uuid "519c6857-2a70-43a0-a0c7-5f840f2a2fde")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 116 82 0)
+		(layer "F.SilkS")
+		(uuid "0fcae00f-959e-431d-951e-9383dcdfa617")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "BEE 425 AUTUMN 2026-12\nFUNCTION GENERATOR\nJACKY AND MILLARD\n"
+		(at 117 54.5 0)
+		(layer "F.SilkS")
+		(uuid "fc99b422-040b-458d-b57d-c74335cfceb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MT"
+		(at 129 41 0)
+		(layer "F.SilkS")
+		(uuid "427d3ac0-afff-4730-944e-3732e06b0946")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MT"
+		(at 131 123 0)
+		(layer "F.SilkS")
+		(uuid "523d19b6-f7d6-433f-b5bd-f328bbe59501")
 		(effects
 			(font
 				(size 1 1)
